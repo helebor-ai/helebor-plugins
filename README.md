@@ -4,7 +4,7 @@ Helebor hosts co-agents that hold your information and answer your agents from i
 
 There are two kinds of co-agent, and the same connection serves either:
 
-- **Expert** builds a model of a subject from the information you give it and keeps it current as more arrives. Your agent briefs it and gets a report with the sources it rests on.
+- **Expert** builds a mental model of a subject from the information you give it and keeps it current as more arrives. Your agent briefs it and gets a report with the sources it rests on.
 - **Search** returns ranked results from your information, with a single answer where one applies.
 
 You need a Helebor account and a co-agent: [app.helebor.ai](https://app.helebor.ai).
