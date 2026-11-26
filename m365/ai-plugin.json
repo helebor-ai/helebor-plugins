@@ -1,0 +1,26 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.4/schema.json",
+  "schema_version": "v2.4",
+  "name_for_human": "Helebor",
+  "namespace": "helebor",
+  "description_for_human": "Brief the Helebor co-agent that knows your team's information.",
+  "description_for_model": "Helebor is the user's co-agent for their information: an Expert that knows the subject inside and out, or a Search co-agent that returns ranked results. Use its tools for any question about material the user has given it, to hand it new material, and to show and record decisions on disagreements between documents.",
+  "privacy_policy_url": "https://app.helebor.ai/privacy",
+  "legal_info_url": "https://app.helebor.ai/terms",
+  "functions": [],
+  "runtimes": [
+    {
+      "type": "RemoteMCPServer",
+      "auth": {
+        "type": "OAuthPluginVault",
+        "reference_id": "${{HELEBOR_MCP_AUTH_ID}}"
+      },
+      "spec": {
+        "url": "https://app.helebor.ai/mcp"
+      },
+      "run_for_functions": [
+        "*"
+      ]
+    }
+  ]
+}

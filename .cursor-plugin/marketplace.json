@@ -1,0 +1,14 @@
+{
+  "name": "helebor-plugins",
+  "owner": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "plugins": [
+    {
+      "name": "helebor",
+      "source": "./agent-plugin",
+      "description": "Connects Cursor to your Helebor co-agent (Expert or Search) for your team's information, and shows the agent how to work with it."
+    }
+  ]
+}

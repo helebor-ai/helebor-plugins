@@ -1,0 +1,20 @@
+{
+  "name": "helebor-plugins",
+  "interface": {
+    "displayName": "Helebor"
+  },
+  "plugins": [
+    {
+      "name": "helebor",
+      "source": {
+        "source": "local",
+        "path": "./openai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

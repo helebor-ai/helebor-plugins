@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.31/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.31",
+  "version": "0.1.0",
+  "id": "a03fab43-2247-4169-9b85-0a792adba27f",
+  "developer": {
+    "name": "Helebor",
+    "websiteUrl": "https://helebor.ai",
+    "privacyUrl": "https://app.helebor.ai/privacy",
+    "termsOfUseUrl": "https://app.helebor.ai/terms"
+  },
+  "name": {
+    "short": "Helebor",
+    "full": "Helebor co-agent"
+  },
+  "description": {
+    "short": "Brief the Helebor co-agent that knows your team's information.",
+    "full": "Helebor hosts co-agents for your team's information. An Expert co-agent builds a robust mental model of the subject your information covers and updates it as new information arrives, so your agents can trust it to know that subject inside and out. Brief it as you would a consultant and it reports back with exact figures, dates and the sentences they come from. A Search co-agent returns ranked results from your information, with a single answer where one applies. Ask a question, commission a larger comparison, hand over new material, and see where documents disagree so you can decide which one holds. Helebor answers only from the information you have given your co-agent."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#1F1A22",
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "heleborAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  },
+  "validDomains": [
+    "helebor.ai",
+    "app.helebor.ai"
+  ]
+}

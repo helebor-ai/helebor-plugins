@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "helebor",
+  "version": "0.1.0",
+  "description": "Connects your agent to your Helebor co-agent (Expert or Search) for your team's information, and shows it how to work with it.",
+  "author": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "homepage": "https://helebor.ai",
+  "license": "MIT",
+  "keywords": ["expert", "knowledge", "search", "mcp"]
+}

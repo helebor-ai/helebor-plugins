@@ -1,0 +1,22 @@
+{
+  "name": "helebor",
+  "displayName": "Helebor",
+  "version": "0.1.0",
+  "description": "Connects Claude to your Helebor co-agent (Expert or Search) for your team's information, and shows Claude how to work with it.",
+  "author": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "homepage": "https://helebor.ai",
+  "license": "MIT",
+  "keywords": [
+    "expert",
+    "knowledge",
+    "search",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://app.helebor.ai/privacy",
+  "termsOfServiceUrl": "https://app.helebor.ai/terms",
+  "supportUrl": "https://app.helebor.ai/support"
+}

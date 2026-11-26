@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.helebor/helebor",
+  "title": "Helebor",
+  "description": "Expert and Search co-agents for your team's information. Exact answers with quoted sources.",
+  "version": "0.1.0",
+  "websiteUrl": "https://helebor.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.helebor.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional co-agent key from the Helebor console, as 'Bearer hlb_...'. Leave unset to sign in instead.",
+          "isRequired": false,
+          "isSecret": true,
+          "placeholder": "Bearer hlb_..."
+        }
+      ]
+    }
+  ]
+}

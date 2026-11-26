@@ -1,0 +1,14 @@
+{
+  "name": "helebor",
+  "description": "Connects Cursor to your Helebor co-agent (Expert or Search) for your team's information, and shows the agent how to work with it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "homepage": "https://helebor.ai",
+  "license": "MIT",
+  "keywords": ["expert", "knowledge", "search", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

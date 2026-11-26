@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "helebor",
+  "version": "0.1.0",
+  "description": "Brief your Helebor co-agent on your team's information and get exact answers with the sentences they come from.",
+  "author": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "homepage": "https://helebor.ai",
+  "license": "MIT",
+  "keywords": ["expert", "knowledge", "search", "research"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Helebor",
+        "shortDescription": "Brief your co-agent",
+        "longDescription": "Helebor hosts co-agents for your team's information. An Expert co-agent builds a robust mental model of the subject your information covers and updates it as new information arrives, so your agents can trust it to know that subject inside and out. Brief it as you would a consultant and it reports back with exact figures, dates and the sentences they come from. A Search co-agent returns ranked results from your information, with a single answer where one applies. Ask a question, commission a larger comparison, hand over new material, and see where documents disagree so you can decide which one holds. Helebor answers only from the information you have given your co-agent; it does not search the web.",
+        "developerName": "Helebor",
+        "category": "Productivity",
+        "capabilities": ["Answer from your information", "Quote sources", "Show disagreements", "Accept new material"],
+        "websiteURL": "https://helebor.ai",
+        "supportURL": "https://app.helebor.ai/support",
+        "privacyPolicyURL": "https://app.helebor.ai/privacy",
+        "termsOfServiceURL": "https://app.helebor.ai/terms",
+        "defaultPrompt": [
+          "Ask Helebor how berth fees at the north harbour changed after the 2031 tariff notice.",
+          "Ask Helebor where the station inspection reports disagree.",
+          "Hand this regatta results sheet to Helebor."
+        ],
+        "brandColor": "#1F1A22",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

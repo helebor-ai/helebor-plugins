@@ -1,0 +1,15 @@
+{
+  "name": "helebor-plugins",
+  "description": "Helebor plugins for Claude Code, claude.ai and Cowork.",
+  "owner": {
+    "name": "Helebor",
+    "url": "https://helebor.ai"
+  },
+  "plugins": [
+    {
+      "name": "helebor",
+      "source": "./claude",
+      "description": "Connects Claude to your Helebor co-agent (Expert or Search) for your team's information, and shows Claude how to work with it."
+    }
+  ]
+}

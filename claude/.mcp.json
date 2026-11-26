@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helebor": {
+      "type": "http",
+      "url": "https://app.helebor.ai/mcp"
+    }
+  }
+}
